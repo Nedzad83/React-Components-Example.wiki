@@ -1,4 +1,4 @@
-Create React App
+Create simple React App
 
 To create a new react project, run (in the terminal window of VS Code) :
 * npx create-react-app redux-saga-example
